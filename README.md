@@ -15,6 +15,19 @@ Aplicación web para diligenciar el formato **AUDITORÍA 5'S** desde el celular 
 - Modo claro, oscuro o automático (según el celular), con el botón de sol/luna o en el menú ⋮.
 - Sin librerías externas: no depende de ningún CDN.
 
+## Tablero de resultados (`/resultados/`)
+
+Página aparte para ver y presentar los resultados mensuales: `https://giraldogaleanoj-cloud.github.io/auditoria-5s/resultados/`
+
+- **Resumen del mes**: resultado general con velocímetro, disciplina, alcance, resultado por área (mes vs mes de comparación), resultado por S, mapa de calor área × S, NC por tipo y observaciones.
+- **Histórico**: tendencia de 6/12 meses o todo, mapa de calor área × mes y tabla (descargable en CSV).
+- **Por área**: tendencia del área contra la planta, detalle por S y puesto entre áreas.
+- **Registrar mes**: se marcan las NC de cada S por área con botones + / − y se calcula todo solo.
+- **Datos y publicación**: carga directa del Excel *Auditorías 5S* (hojas *Histórico* y *Datos Aud. N*) y descarga de `datos.json`.
+- Botón **Presentar** para juntas (pantalla completa, ← → para cambiar de sección).
+
+Lo que se carga o registra queda en el navegador de ese equipo. Para que todos lo vean: *Descargar datos.json* y subirlo a la carpeta `resultados/` del repositorio (reemplaza el anterior).
+
 ## Publicar en GitHub Pages
 
 1. Crea un repositorio en GitHub (por ejemplo `auditoria-5s`).
@@ -42,4 +55,5 @@ js/xlsx-export.js     rellena la plantilla y genera el .xlsx
 js/zip.js             empaquetador .zip mínimo
 js/db.js              almacenamiento local (IndexedDB)
 sw.js, manifest.webmanifest, icons/   app instalable y uso sin conexión
+resultados/           tablero de resultados (index.html, datos.json, css/, js/)
 ```

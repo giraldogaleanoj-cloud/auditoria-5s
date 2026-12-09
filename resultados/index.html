@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Resultados Auditorías 5'S · Planta Ensamble</title>
+  <meta name="description" content="Tablero de resultados mensuales de las auditorías 5'S de Planta Ensamble.">
+  <meta name="theme-color" content="#1f3a5f">
+  <link rel="icon" href="../icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../icons/icon-192.png">
+  <link rel="stylesheet" href="css/tablero.css">
+  <script>
+    (function () { try { var t = localStorage.getItem('a5s-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {} })();
+  </script>
+</head>
+<body>
+  <header class="barra">
+    <div class="barra-in">
+      <div class="marca">
+        <span class="logo" aria-hidden="true">5S</span>
+        <div>
+          <h1>Resultados Auditorías 5'S</h1>
+          <p>Planta Ensamble · Industrias Electromecánicas Magnetron</p>
+        </div>
+      </div>
+      <div class="barra-acc">
+        <a class="btn-barra" href="../" title="Ir a la app para diligenciar auditorías">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v2H9zM6 6h12v14H6z M9 11h6M9 15h4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          <span>Diligenciar auditoría</span>
+        </a>
+        <button class="btn-barra" id="btnPresentar" type="button" title="Modo presentación (pantalla completa)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v11H3zM12 16v4M8 20h8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          <span>Presentar</span>
+        </button>
+        <button class="btn-barra solo-icono" id="btnTema" type="button" title="Cambiar tema claro / oscuro" aria-label="Cambiar tema"></button>
+      </div>
+    </div>
+    <nav class="pestanas" id="pestanas" role="tablist" aria-label="Secciones"></nav>
+  </header>
+
+  <div class="aviso" id="aviso" hidden></div>
+  <main id="vista" class="vista" tabindex="-1">
+    <div class="cargando">Cargando resultados…</div>
+  </main>
+
+  <div id="tt" class="tt" role="tooltip" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="archivoExcel" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden>
+  <input type="file" id="archivoJson" accept=".json,application/json" hidden>
+
+  <noscript>Esta página necesita JavaScript activado.</noscript>
+  <script src="js/lector-excel.js"></script>
+  <script src="js/graficas.js"></script>
+  <script src="js/tablero.js"></script>
+</body>
+</html>
