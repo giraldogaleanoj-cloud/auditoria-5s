@@ -28,6 +28,15 @@ Página aparte para ver y presentar los resultados mensuales: `https://giraldoga
 
 Lo que se carga o registra queda en el navegador de ese equipo. Para que todos lo vean: *Descargar datos.json* y subirlo a la carpeta `resultados/` del repositorio (reemplaza el anterior).
 
+## Diagramas de flujo (`/flujo/`)
+
+Levantamiento de procesos por área y diagrama de toda la planta: `https://giraldogaleanoj-cloud.github.io/auditoria-5s/flujo/`
+
+- **Planta**: avance por área, tarjetas para abrir cada área y el diagrama de la planta (se arma con lo que cada área “recibe de” y “entrega a”).
+- **Llenar área**: qué recibe/entrega, pasos en orden con su tipo (operación, inspección, transporte, espera, almacenamiento, decisión, registro), responsable, equipo, tiempo y distancia. El diagrama se dibuja mientras se escribe; las decisiones permiten la ruta “No” (volver a un paso, ir al fin o salir del proceso).
+- **Documento final**: diagrama de planta, resumen por área y el diagrama + tabla de cada área; se imprime o guarda en PDF. Imágenes en PNG o SVG.
+- **Datos y publicación**: `datos.json` para publicar, exportar/unir áreas sueltas si varias personas llenan.
+
 ## Publicar en GitHub Pages
 
 1. Crea un repositorio en GitHub (por ejemplo `auditoria-5s`).
@@ -56,4 +65,5 @@ js/zip.js             empaquetador .zip mínimo
 js/db.js              almacenamiento local (IndexedDB)
 sw.js, manifest.webmanifest, icons/   app instalable y uso sin conexión
 resultados/           tablero de resultados (index.html, datos.json, css/, js/)
+flujo/                diagramas de flujo por área y de la planta (index.html, datos.json, css/, js/)
 ```

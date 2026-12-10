@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Diagramas de flujo · Planta Ensamble</title>
+  <meta name="description" content="Levantamiento de procesos por área y diagrama de flujo de toda la Planta Ensamble.">
+  <meta name="theme-color" content="#1f3a5f">
+  <link rel="icon" href="../icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../resultados/css/tablero.css">
+  <link rel="stylesheet" href="css/flujo.css">
+  <script>
+    (function () { try { var t = localStorage.getItem('a5s-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {} })();
+  </script>
+</head>
+<body>
+  <header class="barra">
+    <div class="barra-in">
+      <div class="marca">
+        <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 3h8v5H8zM12 8v3M5 11h14M5 11v3M19 11v3M2 14h6v5H2zM16 14h6v5h-6z" fill="none" stroke="#1f3a5f" stroke-width="2" stroke-linejoin="round"/></svg></span>
+        <div>
+          <h1>Diagramas de flujo</h1>
+          <p>Planta Ensamble · Industrias Electromecánicas Magnetron</p>
+        </div>
+      </div>
+      <div class="barra-acc">
+        <a class="btn-barra" href="../resultados/" title="Tablero de resultados 5'S">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>Resultados 5'S</span>
+        </a>
+        <button class="btn-barra solo-icono" id="btnTema" type="button" title="Cambiar tema claro / oscuro" aria-label="Cambiar tema"></button>
+      </div>
+    </div>
+    <nav class="pestanas" id="pestanas" role="tablist" aria-label="Secciones"></nav>
+  </header>
+
+  <div class="aviso" id="aviso" hidden></div>
+  <main id="vista" class="vista" tabindex="-1"><div class="cargando">Cargando…</div></main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="archivoJson" accept=".json,application/json" hidden>
+  <dialog id="grande" class="dlg-grande">
+    <div class="dlg-barra"><b id="grandeTit"></b><div class="dlg-acc"><button class="btn" data-zoom="-1" aria-label="Alejar">−</button><button class="btn" data-zoom="0">Ajustar</button><button class="btn" data-zoom="1" aria-label="Acercar">+</button><button class="btn pri" data-cerrar>Cerrar</button></div></div>
+    <div class="dlg-lienzo" id="grandeLienzo"></div>
+  </dialog>
+
+  <noscript>Esta página necesita JavaScript activado.</noscript>
+  <script src="js/dibujo.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

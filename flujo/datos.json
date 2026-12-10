@@ -1,0 +1,102 @@
+{
+ "version": 1,
+ "actualizado": "2026-12-10T00:00:00.000Z",
+ "planta": "Planta Ensamble",
+ "areas": [
+  {
+   "id": "maq",
+   "nombre": "Maquilas",
+   "estado": "pendiente",
+   "responsable": "",
+   "recibe": "",
+   "entrega": "",
+   "notas": "",
+   "pasos": []
+  },
+  {
+   "id": "bob",
+   "nombre": "Bobinas",
+   "estado": "pendiente",
+   "responsable": "",
+   "recibe": "",
+   "entrega": "",
+   "notas": "",
+   "pasos": []
+  },
+  {
+   "id": "ens",
+   "nombre": "Ensamble",
+   "estado": "pendiente",
+   "responsable": "",
+   "recibe": "",
+   "entrega": "",
+   "notas": "",
+   "pasos": []
+  },
+  {
+   "id": "dis",
+   "nombre": "Distribución",
+   "estado": "pendiente",
+   "responsable": "",
+   "recibe": "",
+   "entrega": "",
+   "notas": "",
+   "pasos": []
+  },
+  {
+   "id": "encd",
+   "nombre": "Encube Distribución",
+   "estado": "pendiente",
+   "responsable": "",
+   "recibe": "",
+   "entrega": "",
+   "notas": "",
+   "pasos": []
+  },
+  {
+   "id": "encp",
+   "nombre": "Encube Potencia",
+   "estado": "pendiente",
+   "responsable": "",
+   "recibe": "",
+   "entrega": "",
+   "notas": "",
+   "pasos": []
+  },
+  {
+   "id": "ter",
+   "nombre": "Terminado",
+   "estado": "pendiente",
+   "responsable": "",
+   "recibe": "",
+   "entrega": "",
+   "notas": "",
+   "pasos": []
+  },
+  {
+   "id": "z10",
+   "nombre": "Zona 10",
+   "estado": "pendiente",
+   "responsable": "",
+   "recibe": "",
+   "entrega": "",
+   "notas": "",
+   "pasos": []
+  }
+ ],
+ "externos": [
+  {
+   "id": "x-mp",
+   "nombre": "Almacén de materia prima"
+  },
+  {
+   "id": "x-met",
+   "nombre": "Planta Metalmecánica"
+  },
+  {
+   "id": "x-desp",
+   "nombre": "Despacho / Cliente"
+  }
+ ],
+ "flujos": []
+}
